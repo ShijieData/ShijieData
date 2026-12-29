@@ -1,7 +1,7 @@
-# 文易 Wenyi · ShijieData
+# 文易 FintextAI · ShijieData
 
 面向经管与社科研究的文献库、实证数据库与 AI 科研工具。  
-Academic literature search, empirical datasets, and AI research skills by [Wenyi (FintextAI)](https://www.fintextai.com).
+Academic literature search, empirical datasets, and AI research skills by [FintextAI](https://www.fintextai.com).
 
 ## 常用入口
 
